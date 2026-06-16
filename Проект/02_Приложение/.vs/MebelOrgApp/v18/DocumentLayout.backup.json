@@ -1,0 +1,178 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D}|MebelOrgApp\\MebelOrgApp.csproj|C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\mebelorgapp\\data\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D}|MebelOrgApp\\MebelOrgApp.csproj|solutionrelative:mebelorgapp\\data\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D}|MebelOrgApp\\MebelOrgApp.csproj|c:\\users\\agbti\\onedrive\\desktop\\demexam\\\u0432\u0430\u0440\u0438\u0430\u043D\u0442\u0437\u0430\u0432\u0442\u0440\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\02_\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\mebelorgapp\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D}|MebelOrgApp\\MebelOrgApp.csproj|solutionrelative:mebelorgapp\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-4B8C-9D0E-1F2A3B4C5D6E}|MebelOrgApp.Tests\\MebelOrgApp.Tests.csproj|c:\\users\\agbti\\onedrive\\desktop\\demexam\\\u0432\u0430\u0440\u0438\u0430\u043D\u0442\u0437\u0430\u0432\u0442\u0440\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\02_\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\mebelorgapp.tests\\mebelorgapp.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-4B8C-9D0E-1F2A3B4C5D6E}|MebelOrgApp.Tests\\MebelOrgApp.Tests.csproj|solutionrelative:mebelorgapp.tests\\mebelorgapp.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D}|MebelOrgApp\\MebelOrgApp.csproj|C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\mebelorgapp\\pages\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D}|MebelOrgApp\\MebelOrgApp.csproj|solutionrelative:mebelorgapp\\pages\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D}|MebelOrgApp\\MebelOrgApp.csproj|C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\mebelorgapp\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D}|MebelOrgApp\\MebelOrgApp.csproj|solutionrelative:mebelorgapp\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D}|MebelOrgApp\\MebelOrgApp.csproj|C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\mebelorgapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D}|MebelOrgApp\\MebelOrgApp.csproj|solutionrelative:mebelorgapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-4B8C-9D0E-1F2A3B4C5D6E}|MebelOrgApp.Tests\\MebelOrgApp.Tests.csproj|c:\\users\\agbti\\onedrive\\desktop\\demexam\\\u0432\u0430\u0440\u0438\u0430\u043D\u0442\u0437\u0430\u0432\u0442\u0440\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\02_\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\mebelorgapp.tests\\producttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-4B8C-9D0E-1F2A3B4C5D6E}|MebelOrgApp.Tests\\MebelOrgApp.Tests.csproj|solutionrelative:mebelorgapp.tests\\producttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D}|MebelOrgApp\\MebelOrgApp.csproj|C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\mebelorgapp\\pages\\catalogpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D}|MebelOrgApp\\MebelOrgApp.csproj|solutionrelative:mebelorgapp\\pages\\catalogpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|MebelOrgApp||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D}|MebelOrgApp\\MebelOrgApp.csproj|C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\mebelorgapp\\pages\\catalogpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D}|MebelOrgApp\\MebelOrgApp.csproj|solutionrelative:mebelorgapp\\pages\\catalogpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Model1.Context.cs",
+              "DocumentMoniker": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp\\Model1.Context.cs",
+              "RelativeDocumentMoniker": "MebelOrgApp\\Model1.Context.cs",
+              "ToolTip": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp\\Model1.Context.cs",
+              "RelativeToolTip": "MebelOrgApp\\Model1.Context.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAwA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T17:04:16.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DbHelper.cs",
+              "DocumentMoniker": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp\\Data\\DbHelper.cs",
+              "RelativeDocumentMoniker": "MebelOrgApp\\Data\\DbHelper.cs",
+              "ToolTip": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp\\Data\\DbHelper.cs",
+              "RelativeToolTip": "MebelOrgApp\\Data\\DbHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T16:55:28.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp\\Model1.edmx",
+              "RelativeDocumentMoniker": "MebelOrgApp\\Model1.edmx",
+              "ToolTip": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "MebelOrgApp\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-06-16T16:51:09.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MebelOrgApp.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp.Tests\\MebelOrgApp.Tests.csproj",
+              "RelativeDocumentMoniker": "MebelOrgApp.Tests\\MebelOrgApp.Tests.csproj",
+              "ToolTip": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp.Tests\\MebelOrgApp.Tests.csproj",
+              "RelativeToolTip": "MebelOrgApp.Tests\\MebelOrgApp.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-16T14:21:54.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomePage.xaml",
+              "DocumentMoniker": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp\\Pages\\HomePage.xaml",
+              "RelativeDocumentMoniker": "MebelOrgApp\\Pages\\HomePage.xaml",
+              "ToolTip": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp\\Pages\\HomePage.xaml",
+              "RelativeToolTip": "MebelOrgApp\\Pages\\HomePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-16T13:34:07.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp\\App.xaml",
+              "RelativeDocumentMoniker": "MebelOrgApp\\App.xaml",
+              "ToolTip": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp\\App.xaml",
+              "RelativeToolTip": "MebelOrgApp\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-16T13:42:38.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MebelOrgApp",
+              "DocumentMoniker": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp\\MebelOrgApp.csproj",
+              "RelativeDocumentMoniker": "MebelOrgApp\\MebelOrgApp.csproj",
+              "ToolTip": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp\\MebelOrgApp.csproj",
+              "RelativeToolTip": "MebelOrgApp\\MebelOrgApp.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-16T13:31:53.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductTests.cs",
+              "DocumentMoniker": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp.Tests\\ProductTests.cs",
+              "RelativeDocumentMoniker": "MebelOrgApp.Tests\\ProductTests.cs",
+              "ToolTip": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp.Tests\\ProductTests.cs",
+              "RelativeToolTip": "MebelOrgApp.Tests\\ProductTests.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAA3wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T14:21:55.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CatalogPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp\\Pages\\CatalogPage.xaml.cs",
+              "RelativeDocumentMoniker": "MebelOrgApp\\Pages\\CatalogPage.xaml.cs",
+              "ToolTip": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp\\Pages\\CatalogPage.xaml.cs",
+              "RelativeToolTip": "MebelOrgApp\\Pages\\CatalogPage.xaml.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T13:29:14.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CatalogPage.xaml",
+              "DocumentMoniker": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp\\Pages\\CatalogPage.xaml",
+              "RelativeDocumentMoniker": "MebelOrgApp\\Pages\\CatalogPage.xaml",
+              "ToolTip": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\\u0412\u0430\u0440\u0438\u0430\u043D\u0442\u0417\u0430\u0432\u0442\u0440\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\02_\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\MebelOrgApp\\Pages\\CatalogPage.xaml",
+              "RelativeToolTip": "MebelOrgApp\\Pages\\CatalogPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-16T12:49:53.151Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

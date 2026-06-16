@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="f7276c4c3d18411a966b73be6fb49c23" Name="Diagram1">
+        <EntityTypeShape EntityType="mebelKingModel.Category" Width="1.5" PointX="0.75" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelKingModel.Creator" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelKingModel.Delivery" Width="1.5" PointX="0.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelKingModel.Order" Width="1.5" PointX="3" PointY="15.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelKingModel.PickUpPoint" Width="1.5" PointX="0.75" PointY="13.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelKingModel.Product" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelKingModel.ProductOrders" Width="1.5" PointX="5.25" PointY="2.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelKingModel.Role" Width="1.5" PointX="1.5" PointY="21.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelKingModel.StatusOrder" Width="1.5" PointX="0.75" PointY="16" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelKingModel.Unit" Width="1.5" PointX="0.75" PointY="10.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="mebelKingModel.User" Width="1.5" PointX="0.75" PointY="18.375" IsExpanded="true" />
+        <AssociationConnector Association="mebelKingModel.FK_Product_Category" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelKingModel.FK_Product_Creator" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelKingModel.FK_Product_Delivery" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelKingModel.FK_Order_PickUpPoint" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelKingModel.FK_Order_StatusOrder" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelKingModel.FK_Order_User" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelKingModel.FK_ProductOrders_Order" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelKingModel.FK_Product_Unit" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelKingModel.FK_ProductOrders_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="mebelKingModel.FK_User_Role" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

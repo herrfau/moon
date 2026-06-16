@@ -1,0 +1,12 @@
+<Application x:Class="MebelOrgApp.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <!-- Цвета из методички Модуля 2 (Прил_3) -->
+        <SolidColorBrush x:Key="MainBackgroundBrush" Color="#FFFFFF" />
+        <SolidColorBrush x:Key="SecondaryBackgroundBrush" Color="#00FFFF" />
+        <SolidColorBrush x:Key="AccentBrush" Color="#0000FF" />
+        <SolidColorBrush x:Key="HighDiscountBrush" Color="#008080" />
+    </Application.Resources>
+</Application>

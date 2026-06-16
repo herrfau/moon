@@ -1,0 +1,97 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\ВариантЗавтра\\Проект\\02_Приложение\\MebelOrgApp.Tests\\MebelOrgApp.Tests.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\ВариантЗавтра\\Проект\\02_Приложение\\MebelOrgApp.Tests\\MebelOrgApp.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\ВариантЗавтра\\Проект\\02_Приложение\\MebelOrgApp.Tests\\MebelOrgApp.Tests.csproj",
+        "projectName": "MebelOrgApp.Tests",
+        "projectPath": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\ВариантЗавтра\\Проект\\02_Приложение\\MebelOrgApp.Tests\\MebelOrgApp.Tests.csproj",
+        "packagesPath": "C:\\Users\\agbti\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\ВариантЗавтра\\Проект\\02_Приложение\\MebelOrgApp.Tests\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\agbti\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net472"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net472": {
+            "framework": "net472",
+            "targetAlias": "net472",
+            "projectReferences": {
+              "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\ВариантЗавтра\\Проект\\02_Приложение\\MebelOrgApp\\MebelOrgApp.csproj": {
+                "projectPath": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\ВариантЗавтра\\Проект\\02_Приложение\\MebelOrgApp\\MebelOrgApp.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net472": {
+          "framework": "net472",
+          "targetAlias": "net472",
+          "dependencies": {
+            "MSTest.TestAdapter": {
+              "target": "Package",
+              "version": "[3.1.1, )"
+            },
+            "MSTest.TestFramework": {
+              "target": "Package",
+              "version": "[3.1.1, )"
+            },
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.8.0, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.301\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\ВариантЗавтра\\Проект\\02_Приложение\\MebelOrgApp\\MebelOrgApp.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\ВариантЗавтра\\Проект\\02_Приложение\\MebelOrgApp\\MebelOrgApp.csproj",
+        "projectName": "MebelOrgApp",
+        "projectPath": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\ВариантЗавтра\\Проект\\02_Приложение\\MebelOrgApp\\MebelOrgApp.csproj",
+        "UsingMicrosoftNETSdk": false,
+        "frameworks": {
+          "net472": {
+            "framework": "net472",
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net472": {
+          "framework": "net472"
+        }
+      }
+    }
+  }
+}

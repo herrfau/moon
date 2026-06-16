@@ -1,0 +1,170 @@
+<Page x:Class="MebelOrgApp.Pages.CatalogPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:conv="clr-namespace:MebelOrgApp.Converters"
+      Title="Каталог товаров"
+      FontFamily="Calibri"
+      Background="{StaticResource MainBackgroundBrush}">
+    <Page.Resources>
+        <BooleanToVisibilityConverter x:Key="BoolToVis" />
+        <conv:PhotoPathConverter x:Key="PhotoPathConv" />
+    </Page.Resources>
+
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- Поиск/сортировка/фильтр — только менеджеру и администратору (по заданию, Модуль 1:
+             гость/клиент видят товары без фильтрации/сортировки/поиска) -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,12"
+                    Visibility="{Binding IsManagerOrAdmin, Converter={StaticResource BoolToVis}}">
+            <TextBlock Text="Поиск:" VerticalAlignment="Center" Margin="0,0,4,0" />
+            <TextBox x:Name="SearchTextBox" Width="220" Margin="0,0,16,0"
+                     TextChanged="Filter_Changed" />
+
+            <TextBlock Text="Сортировка:" VerticalAlignment="Center" Margin="0,0,4,0" />
+            <ComboBox x:Name="SortComboBox" Width="200" Margin="0,0,16,0"
+                      SelectionChanged="Filter_Changed">
+                <ComboBoxItem Content="По названию (А-Я)" Tag="NameAsc" IsSelected="True" />
+                <ComboBoxItem Content="По названию (Я-А)" Tag="NameDesc" />
+                <ComboBoxItem Content="По цене (возр.)" Tag="PriceAsc" />
+                <ComboBoxItem Content="По цене (убыв.)" Tag="PriceDesc" />
+                <ComboBoxItem Content="По остатку (возр.)" Tag="StockAsc" />
+                <ComboBoxItem Content="По остатку (убыв.)" Tag="StockDesc" />
+                <ComboBoxItem Content="По скидке (возр.)" Tag="DiscountAsc" />
+                <ComboBoxItem Content="По скидке (убыв.)" Tag="DiscountDesc" />
+            </ComboBox>
+
+            <TextBlock Text="Скидка:" VerticalAlignment="Center" Margin="0,0,4,0" />
+            <ComboBox x:Name="DiscountComboBox" Width="180"
+                      SelectionChanged="Filter_Changed">
+                <ComboBoxItem Content="Все диапазоны" Tag="All" IsSelected="True" />
+                <ComboBoxItem Content="0 - 10,99%" Tag="Low" />
+                <ComboBoxItem Content="11 - 14,99%" Tag="Mid" />
+                <ComboBoxItem Content="15% и более" Tag="High" />
+            </ComboBox>
+
+            <!-- Добавление товара — только администратору (по заданию, Модуль 3) -->
+            <Button x:Name="AddButton" Content="Добавить товар" Margin="24,0,0,0" Width="140"
+                    Background="{StaticResource AccentBrush}" Foreground="White"
+                    Click="AddButton_Click"
+                    Visibility="{Binding IsAdministrator, Converter={StaticResource BoolToVis}}" />
+        </StackPanel>
+
+        <!-- Карточный список товаров по макету ТЗ: Фото | Категория/Наименование + реквизиты | Действующая скидка -->
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <ItemsControl x:Name="ProductsList">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Border Margin="0,0,0,10" BorderBrush="Black" BorderThickness="1" Padding="10">
+                            <Border.Style>
+                                <Style TargetType="Border">
+                                    <Setter Property="Background" Value="White" />
+                                    <Style.Triggers>
+                                        <DataTrigger Binding="{Binding IsOutOfStock}" Value="True">
+                                            <Setter Property="Background" Value="#D3D3D3" />
+                                        </DataTrigger>
+                                        <DataTrigger Binding="{Binding IsHighDiscount}" Value="True">
+                                            <Setter Property="Background" Value="#008080" />
+                                        </DataTrigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </Border.Style>
+
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="120" />
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="110" />
+                                </Grid.ColumnDefinitions>
+
+                                <!-- Фото товара (или заглушка picture.png, если файла нет) -->
+                                <Border Grid.Column="0" BorderBrush="Gray" BorderThickness="1"
+                                        Width="100" Height="100" VerticalAlignment="Top"
+                                        Background="White" Margin="0,0,10,0">
+                                    <Image Source="{Binding PhotoPath, Converter={StaticResource PhotoPathConv}}"
+                                           Stretch="Uniform" />
+                                </Border>
+
+                                <!-- Категория/Наименование + реквизиты товара -->
+                                <StackPanel Grid.Column="1">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="{Binding CategoryName}" FontWeight="Bold" FontSize="14" />
+                                        <TextBlock Text=" | " FontWeight="Bold" FontSize="14" />
+                                        <TextBlock Text="{Binding ProductName}" FontWeight="Bold" FontSize="14" />
+                                    </StackPanel>
+
+                                    <TextBlock Margin="0,4,0,0" TextWrapping="Wrap">
+                                        <Run Text="Описание товара: " FontWeight="SemiBold" />
+                                        <Run Text="{Binding Description}" />
+                                    </TextBlock>
+                                    <TextBlock Margin="0,2,0,0">
+                                        <Run Text="Производитель: " FontWeight="SemiBold" />
+                                        <Run Text="{Binding ManufacturerName}" />
+                                    </TextBlock>
+                                    <TextBlock Margin="0,2,0,0">
+                                        <Run Text="Поставщик: " FontWeight="SemiBold" />
+                                        <Run Text="{Binding SupplierName}" />
+                                    </TextBlock>
+
+                                    <StackPanel Orientation="Horizontal" Margin="0,2,0,0">
+                                        <TextBlock Text="Цена: " FontWeight="SemiBold" />
+                                        <TextBlock Text="{Binding Price, StringFormat='{}{0:N2} руб.'}"
+                                                   TextDecorations="Strikethrough" Foreground="Red"
+                                                   Visibility="{Binding HasDiscount, Converter={StaticResource BoolToVis}}"
+                                                   Margin="0,0,6,0" />
+                                        <TextBlock Foreground="Black">
+                                            <TextBlock.Style>
+                                                <Style TargetType="TextBlock">
+                                                    <Style.Triggers>
+                                                        <DataTrigger Binding="{Binding HasDiscount}" Value="True">
+                                                            <Setter Property="Text" Value="{Binding PriceWithDiscount, StringFormat='{}{0:N2} руб.'}" />
+                                                        </DataTrigger>
+                                                        <DataTrigger Binding="{Binding HasDiscount}" Value="False">
+                                                            <Setter Property="Text" Value="{Binding Price, StringFormat='{}{0:N2} руб.'}" />
+                                                        </DataTrigger>
+                                                    </Style.Triggers>
+                                                </Style>
+                                            </TextBlock.Style>
+                                        </TextBlock>
+                                    </StackPanel>
+
+                                    <TextBlock Margin="0,2,0,0">
+                                        <Run Text="Единица измерения: " FontWeight="SemiBold" />
+                                        <Run Text="{Binding UnitName}" />
+                                    </TextBlock>
+                                    <TextBlock Margin="0,2,0,0">
+                                        <Run Text="Количество на складе: " FontWeight="SemiBold" />
+                                        <Run Text="{Binding StockQuantity}" />
+                                    </TextBlock>
+
+                                    <!-- Изменить/Удалить — только администратору (по заданию, Модуль 3) -->
+                                    <StackPanel Orientation="Horizontal" Margin="0,8,0,0"
+                                                Visibility="{Binding DataContext.IsAdministrator, RelativeSource={RelativeSource AncestorType=Page}, Converter={StaticResource BoolToVis}}">
+                                        <Button Content="Изменить" Width="90" Margin="0,0,6,0"
+                                                Click="EditButton_Click" Tag="{Binding}" />
+                                        <Button Content="Удалить" Width="90"
+                                                Click="DeleteButton_Click" Tag="{Binding}" />
+                                    </StackPanel>
+                                </StackPanel>
+
+                                <!-- Действующая скидка -->
+                                <Border Grid.Column="2" BorderBrush="Black" BorderThickness="1"
+                                        VerticalAlignment="Top" Padding="6" Background="White">
+                                    <StackPanel>
+                                        <TextBlock Text="Действующая скидка" FontWeight="Bold"
+                                                   TextWrapping="Wrap" TextAlignment="Center" FontSize="12" />
+                                        <TextBlock Text="{Binding Discount, StringFormat='{}{0:N2}%'}"
+                                                   HorizontalAlignment="Center" Margin="0,4,0,0" FontSize="14" />
+                                    </StackPanel>
+                                </Border>
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+    </Grid>
+</Page>

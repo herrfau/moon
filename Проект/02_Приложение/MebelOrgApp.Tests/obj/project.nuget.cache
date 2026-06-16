@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "JrtjrScUp/w=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\agbti\\OneDrive\\Desktop\\demExam\\ВариантЗавтра\\Проект\\02_Приложение\\MebelOrgApp.Tests\\MebelOrgApp.Tests.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\agbti\\.nuget\\packages\\microsoft.codecoverage\\17.8.0\\microsoft.codecoverage.17.8.0.nupkg.sha512",
+    "C:\\Users\\agbti\\.nuget\\packages\\microsoft.net.test.sdk\\17.8.0\\microsoft.net.test.sdk.17.8.0.nupkg.sha512",
+    "C:\\Users\\agbti\\.nuget\\packages\\mstest.testadapter\\3.1.1\\mstest.testadapter.3.1.1.nupkg.sha512",
+    "C:\\Users\\agbti\\.nuget\\packages\\mstest.testframework\\3.1.1\\mstest.testframework.3.1.1.nupkg.sha512"
+  ],
+  "logs": []
+}
